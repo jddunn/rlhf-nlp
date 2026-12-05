@@ -65,6 +65,6 @@ trl==0.7.7
 typing_extensions==4.9.0
 tyro==0.6.2
 tzdata==2023.3
-urllib3==2.1.0
+urllib3==2.8.0
 xxhash==3.4.1
 yarl==1.9.4
