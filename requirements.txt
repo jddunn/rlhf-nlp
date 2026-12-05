@@ -6,7 +6,7 @@ attrs==23.1.0
 bitsandbytes==0.41.3.post2
 certifi==2023.11.17
 charset-normalizer==3.3.2
-datasets==2.16.0
+datasets==5.0.1
 dill==0.3.7
 docstring-parser==0.15
 filelock==3.13.1
