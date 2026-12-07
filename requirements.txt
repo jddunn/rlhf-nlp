@@ -55,7 +55,7 @@ shtab==1.6.5
 six==1.16.0
 sympy==1.12
 tokenizers==0.15.0
-torch==2.1.2
+torch==2.13.0
 torchaudio==2.1.2
 torchvision==0.16.2
 tqdm==4.66.3
